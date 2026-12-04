@@ -45,6 +45,19 @@
     .entry-audience { font-size: 13px; color: var(--brand); font-weight: 600; }
     .entry-desc { font-size: 14px; color: var(--muted); }
 
+    .featured-entry { margin: -38px 0 56px; }
+    .featured-card {
+      display: flex; align-items: center; gap: 18px;
+      background: var(--card); border: 2px solid var(--brand); border-radius: 18px;
+      padding: 22px 26px; text-decoration: none; color: inherit;
+      box-shadow: 0 6px 20px rgba(15, 110, 98, 0.08);
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .featured-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(15, 110, 98, 0.16); }
+    .featured-card:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+    .featured-body { display: flex; flex-direction: column; gap: 4px; }
+    .featured-go { margin-left: auto; color: var(--brand); font-weight: 650; white-space: nowrap; }
+
     .section-title { font-size: 22px; margin: 0 0 18px; }
     .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 40px; }
     .step { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
@@ -112,6 +125,17 @@
         <span class="entry-name">我是中学生</span>
         <span class="entry-audience">成就版</span>
         <span class="entry-desc">不打怪不打扮，用诊断记录赢取成就称号；排名功能后续上线。</span>
+      </a>
+    </div>
+
+    <div class="featured-entry">
+      <a class="featured-card" href="/knowledge-system/">
+        <span class="entry-emoji">📚</span>
+        <span class="featured-body">
+          <span class="entry-name">知识体系总结</span>
+          <span class="entry-desc">站长个人原创的各学科知识体系：分学科、按小学低年级 / 小学中高年级 / 初中 / 高中四个阶段梳理，含知识点目录、核心内容解读与知识脑图，持续增补。</span>
+        </span>
+        <span class="featured-go">进入 →</span>
       </a>
     </div>
 
